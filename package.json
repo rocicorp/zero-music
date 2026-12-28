@@ -17,7 +17,7 @@
     "typescript": "~6.0.3"
   },
   "overrides": {
-    "@rocicorp/zero": "1.13.0"
+    "@rocicorp/zero": "1.14.0"
   },
   "prettier": "@rocicorp/prettier-config",
   "trustedDependencies": [
